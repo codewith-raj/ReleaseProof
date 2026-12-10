@@ -26,3 +26,8 @@ The original production audit identified MongoDB driver advisories. Updated Mong
 Captured real Git imports and sanitized reporter output for c25fb60 (26 passing tests) and 604a54b (36 passing tests). The recorded API case moved from ready to blocked with five stale evidence items and returned to ready at revision two. See docs/self-verification, the actual Chrome screenshots, the 90-second demo, API and architecture notes, assessment checklist and interview guide. Added a GitHub Actions definition; a hosted run requires publication. Suggested commit: docs: capture actual release evidence and assessment handoff.
 
 The local secret-pattern inspection found no matching private keys, JWTs, GitHub tokens, AWS access keys or credential-bearing MongoDB URLs in submission files. Environment files and local database contents are ignored. This check has limited pattern coverage. The developer's three to five genuine Code0 activities and public GitHub submission remain open.
+
+## Submission preparation
+Clean-cloned 5972e51 outside the workspace. Lockfile installation, lint, all 36 tests, production build, browser smoke and self-verification replay passed, leaving the clone clean. The production-mode startup probe verified static delivery and auth behavior. Running the seed CLI twice produced one synthetic project. The host preview returned HTTP 200 and database connected through port 5173. See TESTING.md and SUBMISSION-CHECKLIST.md. Suggested commit: docs: record clean-clone verification results.
+
+Ritik's final Code0 review checkpoint is available now: trace evidence freshness from the API to policy evaluation, check it against the exported study, and record the actual extension interaction and independent result.

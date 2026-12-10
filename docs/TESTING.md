@@ -29,6 +29,12 @@ Registered an isolated account, created a project, registered a provider and con
 
 Run npm ci --include=dev, npm run lint, npm test, npm run build and npm run test:browser. npm run self-verify replays the saved repository study. Set CAPTURE_SCREENS=1 before the browser test to capture screenshots. Test databases have independent ports and temporary data directories. Test entry points do not read a production MONGODB_URI.
 
+### Clean-clone result
+
+Cloned local submission commit 5972e51 into an independent Windows temporary directory outside the project. With Node 22.13.1 and npm 10.9.2, npm ci --include=dev --engine-strict installed 606 packages. Lint passed, 36 tests passed in five files, Vite built the production client, Chrome completed the full workflow and npm run self-verify reproduced the ready → blocked → ready sequence. The clone's final git status was clean. npm emitted deprecation notices for ESLint 9 and the transitive whatwg-encoding package.
+
+A separate local production-mode startup probe verified process health, database readiness, SPA deep links, static assets, missing-asset 404s, private-API authentication and Secure cookie issuance. The seed CLI was invoked twice against the same isolated registered account and left exactly one synthetic project. The documentation check resolved all 24 local links and image references.
+
 ### Remaining verification boundaries
 
 Live Atlas networking, a public HTTPS deployment, hosted GitHub Actions, independent Code0 sessions, penetration testing, screen-reader testing and production load limits require additional evidence. The current automated workflow covers Chromium. Real-device, Firefox and Safari checks have not been performed.
