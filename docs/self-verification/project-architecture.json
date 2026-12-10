@@ -1,0 +1,59 @@
+[
+  {
+    "name": "Analysis engines",
+    "category": "library",
+    "directories": [
+      "server/src/engines"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "MongoDB models",
+    "category": "database",
+    "directories": [
+      "server/src/models.js"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "Express API",
+    "category": "api",
+    "directories": [
+      "server/src"
+    ],
+    "dependencies": [
+      "Analysis engines",
+      "MongoDB models"
+    ]
+  },
+  {
+    "name": "Verification and developer tools",
+    "category": "tests",
+    "directories": [
+      "docs",
+      "server/tests",
+      "client/tests",
+      "examples",
+      "scripts",
+      ".github",
+      "package.json",
+      "package-lock.json",
+      "eslint.config.js",
+      "vite.config.js",
+      "vitest.config.js"
+    ],
+    "dependencies": [
+      "Express API"
+    ]
+  },
+  {
+    "name": "React workspace",
+    "category": "frontend",
+    "directories": [
+      "client"
+    ],
+    "dependencies": [
+      "Express API"
+    ]
+  }
+]

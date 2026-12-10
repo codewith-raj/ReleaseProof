@@ -1,0 +1,332 @@
+{
+  "numTotalTestSuites": 6,
+  "numPassedTestSuites": 6,
+  "numFailedTestSuites": 0,
+  "numPendingTestSuites": 0,
+  "numTotalTests": 26,
+  "numPassedTests": 26,
+  "numFailedTests": 0,
+  "numPendingTests": 0,
+  "numTodoTests": 0,
+  "snapshot": {
+    "added": 0,
+    "failure": false,
+    "filesAdded": 0,
+    "filesRemoved": 0,
+    "filesRemovedList": [],
+    "filesUnmatched": 0,
+    "filesUpdated": 0,
+    "matched": 0,
+    "total": 0,
+    "unchecked": 0,
+    "uncheckedKeysByFile": [],
+    "unmatched": 0,
+    "updated": 0,
+    "didUpdate": false
+  },
+  "startTime": 1796936900296,
+  "success": true,
+  "testResults": [
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [],
+          "fullName": "protects routes, validates registration, stores only bcrypt hashes and authenticates",
+          "status": "passed",
+          "title": "protects routes, validates registration, stores only bcrypt hashes and authenticates",
+          "duration": 1400.0006999999996,
+          "failureMessages": [],
+          "meta": {}
+        },
+        {
+          "ancestorTitles": [],
+          "fullName": "scopes projects, validates references, and persists change analysis",
+          "status": "passed",
+          "title": "scopes projects, validates references, and persists change analysis",
+          "duration": 115.90729999999985,
+          "failureMessages": [],
+          "meta": {}
+        },
+        {
+          "ancestorTitles": [],
+          "fullName": "enforces evidence and revision gates through release including concurrent mutations",
+          "status": "passed",
+          "title": "enforces evidence and revision gates through release including concurrent mutations",
+          "duration": 477.64400000000023,
+          "failureMessages": [],
+          "meta": {}
+        },
+        {
+          "ancestorTitles": [],
+          "fullName": "creates labeled examples with passing, stale, failed and unmapped releases",
+          "status": "passed",
+          "title": "creates labeled examples with passing, stale, failed and unmapped releases",
+          "duration": 128.2575999999999,
+          "failureMessages": [],
+          "meta": {}
+        }
+      ],
+      "startTime": 1796936905360,
+      "endTime": 1796936907482.2576,
+      "status": "passed",
+      "message": "",
+      "name": "server/tests/api.test.js"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Git records"
+          ],
+          "fullName": "Git records imports binary A/M/D and preserves spaces",
+          "status": "passed",
+          "title": "imports binary A/M/D and preserves spaces",
+          "duration": 1.8293999999999642,
+          "failureMessages": [],
+          "meta": {}
+        },
+        {
+          "ancestorTitles": [
+            "Git records"
+          ],
+          "fullName": "Git records rejects invalid or oversized records 0",
+          "status": "passed",
+          "title": "rejects invalid or oversized records 0",
+          "duration": 0.954900000000066,
+          "failureMessages": [],
+          "meta": {}
+        },
+        {
+          "ancestorTitles": [
+            "Git records"
+          ],
+          "fullName": "Git records rejects invalid or oversized records 1",
+          "status": "passed",
+          "title": "rejects invalid or oversized records 1",
+          "duration": 0.18210000000010496,
+          "failureMessages": [],
+          "meta": {}
+        },
+        {
+          "ancestorTitles": [
+            "Git records"
+          ],
+          "fullName": "Git records rejects invalid or oversized records 2",
+          "status": "passed",
+          "title": "rejects invalid or oversized records 2",
+          "duration": 0.18050000000005184,
+          "failureMessages": [],
+          "meta": {}
+        },
+        {
+          "ancestorTitles": [
+            "Git records"
+          ],
+          "fullName": "Git records rejects invalid or oversized records 3",
+          "status": "passed",
+          "title": "rejects invalid or oversized records 3",
+          "duration": 0.24959999999998672,
+          "failureMessages": [],
+          "meta": {}
+        },
+        {
+          "ancestorTitles": [
+            "Git records"
+          ],
+          "fullName": "Git records rejects invalid or oversized records 4",
+          "status": "passed",
+          "title": "rejects invalid or oversized records 4",
+          "duration": 0.19659999999998945,
+          "failureMessages": [],
+          "meta": {}
+        },
+        {
+          "ancestorTitles": [
+            "Git records"
+          ],
+          "fullName": "Git records rejects invalid or oversized records 5",
+          "status": "passed",
+          "title": "rejects invalid or oversized records 5",
+          "duration": 0.15350000000000819,
+          "failureMessages": [],
+          "meta": {}
+        },
+        {
+          "ancestorTitles": [
+            "Git records"
+          ],
+          "fullName": "Git records rejects invalid or oversized records 6",
+          "status": "passed",
+          "title": "rejects invalid or oversized records 6",
+          "duration": 0.2903999999999769,
+          "failureMessages": [],
+          "meta": {}
+        },
+        {
+          "ancestorTitles": [
+            "Git records"
+          ],
+          "fullName": "Git records rejects invalid or oversized records 7",
+          "status": "passed",
+          "title": "rejects invalid or oversized records 7",
+          "duration": 0.37819999999999254,
+          "failureMessages": [],
+          "meta": {}
+        },
+        {
+          "ancestorTitles": [
+            "Git records"
+          ],
+          "fullName": "Git records rejects invalid or oversized records 8",
+          "status": "passed",
+          "title": "rejects invalid or oversized records 8",
+          "duration": 0.4253999999999678,
+          "failureMessages": [],
+          "meta": {}
+        },
+        {
+          "ancestorTitles": [
+            "Git records"
+          ],
+          "fullName": "Git records normalizes directory separators and a leading dot",
+          "status": "passed",
+          "title": "normalizes directory separators and a leading dot",
+          "duration": 0.3125999999999749,
+          "failureMessages": [],
+          "meta": {}
+        },
+        {
+          "ancestorTitles": [
+            "Git records"
+          ],
+          "fullName": "Git records selects longest boundary-aware match and reports ambiguity",
+          "status": "passed",
+          "title": "selects longest boundary-aware match and reports ambiguity",
+          "duration": 0.572400000000016,
+          "failureMessages": [],
+          "meta": {}
+        },
+        {
+          "ancestorTitles": [
+            "candidate context"
+          ],
+          "fullName": "candidate context normalizes order, ignores titles, captures graph, commit and verification changes",
+          "status": "passed",
+          "title": "normalizes order, ignores titles, captures graph, commit and verification changes",
+          "duration": 1.3736999999999853,
+          "failureMessages": [],
+          "meta": {}
+        },
+        {
+          "ancestorTitles": [
+            "candidate context"
+          ],
+          "fullName": "candidate context derives stable requirements, readiness, stale and missing states",
+          "status": "passed",
+          "title": "derives stable requirements, readiness, stale and missing states",
+          "duration": 0.7992000000000417,
+          "failureMessages": [],
+          "meta": {}
+        },
+        {
+          "ancestorTitles": [
+            "Vitest ingestion"
+          ],
+          "fullName": "Vitest ingestion reads the genuine runner fixture",
+          "status": "passed",
+          "title": "reads the genuine runner fixture",
+          "duration": 5.412500000000023,
+          "failureMessages": [],
+          "meta": {}
+        },
+        {
+          "ancestorTitles": [
+            "Vitest ingestion"
+          ],
+          "fullName": "Vitest ingestion rejects invalid report 0",
+          "status": "passed",
+          "title": "rejects invalid report 0",
+          "duration": 0.4067999999999756,
+          "failureMessages": [],
+          "meta": {}
+        },
+        {
+          "ancestorTitles": [
+            "Vitest ingestion"
+          ],
+          "fullName": "Vitest ingestion rejects invalid report 1",
+          "status": "passed",
+          "title": "rejects invalid report 1",
+          "duration": 0.43990000000007967,
+          "failureMessages": [],
+          "meta": {}
+        },
+        {
+          "ancestorTitles": [
+            "Vitest ingestion"
+          ],
+          "fullName": "Vitest ingestion rejects invalid report 2",
+          "status": "passed",
+          "title": "rejects invalid report 2",
+          "duration": 0.3567999999999074,
+          "failureMessages": [],
+          "meta": {}
+        },
+        {
+          "ancestorTitles": [
+            "Vitest ingestion"
+          ],
+          "fullName": "Vitest ingestion rejects invalid report 3",
+          "status": "passed",
+          "title": "rejects invalid report 3",
+          "duration": 0.37980000000004566,
+          "failureMessages": [],
+          "meta": {}
+        },
+        {
+          "ancestorTitles": [
+            "Vitest ingestion"
+          ],
+          "fullName": "Vitest ingestion blocks empty, failing and skipped-only reports",
+          "status": "passed",
+          "title": "blocks empty, failing and skipped-only reports",
+          "duration": 0.9067999999999756,
+          "failureMessages": [],
+          "meta": {}
+        }
+      ],
+      "startTime": 1796936901267,
+      "endTime": 1796936901282.9067,
+      "status": "passed",
+      "message": "",
+      "name": "server/tests/engines.test.js"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [],
+          "fullName": "terminates on a diamond with a cycle and finds shortest impact paths",
+          "status": "passed",
+          "title": "terminates on a diamond with a cycle and finds shortest impact paths",
+          "duration": 3.2209000000000287,
+          "failureMessages": [],
+          "meta": {}
+        },
+        {
+          "ancestorTitles": [],
+          "fullName": "initializes every changed source and ignores unknown sources",
+          "status": "passed",
+          "title": "initializes every changed source and ignores unknown sources",
+          "duration": 0.6832999999999174,
+          "failureMessages": [],
+          "meta": {}
+        }
+      ],
+      "startTime": 1796936901048,
+      "endTime": 1796936901051.6833,
+      "status": "passed",
+      "message": "",
+      "name": "server/tests/graph.test.js"
+    }
+  ]
+}

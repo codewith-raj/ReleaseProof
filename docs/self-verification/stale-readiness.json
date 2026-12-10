@@ -1,0 +1,1039 @@
+{
+  "changedFileSummary": {
+    "added": 38,
+    "modified": 9,
+    "deleted": 0,
+    "total": 47
+  },
+  "impactSummary": {
+    "changed": 5,
+    "direct": 0,
+    "indirect": 0,
+    "unaffected": 0
+  },
+  "blockingReasons": [
+    "Evidence belongs to an earlier context",
+    "Evidence belongs to an earlier context",
+    "Evidence belongs to an earlier context",
+    "Evidence belongs to an earlier context",
+    "Evidence required",
+    "Evidence required",
+    "Evidence belongs to an earlier context"
+  ],
+  "project": {
+    "id": "6b1b1a46d195c3bf55323cf4",
+    "name": "ReleaseProof",
+    "synthetic": false
+  },
+  "release": {
+    "_id": "6b1b1a46d195c3bf55323cf9",
+    "project": "6b1b1a46d195c3bf55323cf4",
+    "createdBy": "6b1b1a46d195c3bf55323cf3",
+    "title": "ReleaseProof implementation review",
+    "description": "",
+    "version": "assessment",
+    "baseCommit": "96df73f7e06468d9a7e373aa3b25299983a88293",
+    "targetCommit": "604a54bc90410be540c4e4dd5abc4a70c7c5b8bc",
+    "changeType": "feature",
+    "revision": 2,
+    "serial": 8,
+    "changedFiles": [
+      {
+        "path": "client/index.html",
+        "status": "modified"
+      },
+      {
+        "path": "client/postcss.config.js",
+        "status": "modified"
+      },
+      {
+        "path": "client/src/Auth.jsx",
+        "status": "added"
+      },
+      {
+        "path": "client/src/Chart.jsx",
+        "status": "added"
+      },
+      {
+        "path": "client/src/Editors.jsx",
+        "status": "added"
+      },
+      {
+        "path": "client/src/Graph.jsx",
+        "status": "added"
+      },
+      {
+        "path": "client/src/Release.jsx",
+        "status": "added"
+      },
+      {
+        "path": "client/src/Workspace.jsx",
+        "status": "added"
+      },
+      {
+        "path": "client/src/api.js",
+        "status": "added"
+      },
+      {
+        "path": "client/src/main.jsx",
+        "status": "added"
+      },
+      {
+        "path": "client/src/style.css",
+        "status": "added"
+      },
+      {
+        "path": "client/src/ui.jsx",
+        "status": "added"
+      },
+      {
+        "path": "client/tailwind.config.js",
+        "status": "modified"
+      },
+      {
+        "path": "client/tests/workspace.test.jsx",
+        "status": "added"
+      },
+      {
+        "path": "docs/PROGRESS.md",
+        "status": "modified"
+      },
+      {
+        "path": "eslint.config.js",
+        "status": "modified"
+      },
+      {
+        "path": "examples/git-changes/README.md",
+        "status": "added"
+      },
+      {
+        "path": "examples/test-reports/graph-vitest.json",
+        "status": "added"
+      },
+      {
+        "path": "package-lock.json",
+        "status": "modified"
+      },
+      {
+        "path": "package.json",
+        "status": "modified"
+      },
+      {
+        "path": "scripts/browser-smoke.js",
+        "status": "added"
+      },
+      {
+        "path": "scripts/dev.js",
+        "status": "added"
+      },
+      {
+        "path": "scripts/local-mongo.js",
+        "status": "added"
+      },
+      {
+        "path": "scripts/seed.js",
+        "status": "added"
+      },
+      {
+        "path": "scripts/self-verify.js",
+        "status": "added"
+      },
+      {
+        "path": "server/src/app.js",
+        "status": "added"
+      },
+      {
+        "path": "server/src/auth.js",
+        "status": "added"
+      },
+      {
+        "path": "server/src/engines/changes.js",
+        "status": "added"
+      },
+      {
+        "path": "server/src/engines/context.js",
+        "status": "added"
+      },
+      {
+        "path": "server/src/engines/evidence.js",
+        "status": "added"
+      },
+      {
+        "path": "server/src/engines/graph.js",
+        "status": "added"
+      },
+      {
+        "path": "server/src/engines/patch.js",
+        "status": "added"
+      },
+      {
+        "path": "server/src/engines/policy.js",
+        "status": "added"
+      },
+      {
+        "path": "server/src/errors.js",
+        "status": "added"
+      },
+      {
+        "path": "server/src/models.js",
+        "status": "added"
+      },
+      {
+        "path": "server/src/routes.js",
+        "status": "added"
+      },
+      {
+        "path": "server/src/services/demo.js",
+        "status": "added"
+      },
+      {
+        "path": "server/src/services/project.js",
+        "status": "added"
+      },
+      {
+        "path": "server/src/services/release.js",
+        "status": "added"
+      },
+      {
+        "path": "server/src/start.js",
+        "status": "added"
+      },
+      {
+        "path": "server/src/validation.js",
+        "status": "added"
+      },
+      {
+        "path": "server/tests/api.test.js",
+        "status": "added"
+      },
+      {
+        "path": "server/tests/engines.test.js",
+        "status": "added"
+      },
+      {
+        "path": "server/tests/graph.test.js",
+        "status": "added"
+      },
+      {
+        "path": "server/tests/patch.test.js",
+        "status": "added"
+      },
+      {
+        "path": "vite.config.js",
+        "status": "modified"
+      },
+      {
+        "path": "vitest.config.js",
+        "status": "modified"
+      }
+    ],
+    "status": "analyzed",
+    "events": [
+      {
+        "at": "2026-12-10T21:31:50.674Z",
+        "text": "Candidate created"
+      },
+      {
+        "at": "2026-12-10T21:31:50.836Z",
+        "text": "Change analysis completed",
+        "decision": "Blocked"
+      },
+      {
+        "at": "2026-12-10T21:31:50.885Z",
+        "text": "Evidence submitted · Passing tests · Analysis engines",
+        "decision": "Blocked"
+      },
+      {
+        "at": "2026-12-10T21:31:50.907Z",
+        "text": "Evidence submitted · Passing tests · MongoDB models",
+        "decision": "Blocked"
+      },
+      {
+        "at": "2026-12-10T21:31:50.933Z",
+        "text": "Evidence submitted · Passing tests · Express API",
+        "decision": "Blocked"
+      },
+      {
+        "at": "2026-12-10T21:31:50.954Z",
+        "text": "Evidence submitted · Passing tests · Verification and developer tools",
+        "decision": "Blocked"
+      },
+      {
+        "at": "2026-12-10T21:31:50.977Z",
+        "text": "Evidence submitted · Document rollback procedure",
+        "decision": "Ready for review"
+      },
+      {
+        "at": "2026-12-10T21:31:51.018Z",
+        "text": "Candidate marked ready",
+        "decision": "Ready for review"
+      },
+      {
+        "at": "2026-12-10T21:31:51.063Z",
+        "text": "Candidate updated",
+        "decision": "Blocked"
+      }
+    ],
+    "createdAt": "2026-12-10T21:31:50.675Z",
+    "updatedAt": "2026-12-10T21:31:51.064Z",
+    "__v": 8,
+    "patchDigest": null,
+    "snapshot": {
+      "components": [
+        {
+          "id": "6b1b1a46d195c3bf55323cf5",
+          "name": "Analysis engines",
+          "category": "library",
+          "criticality": "medium",
+          "review": false,
+          "directories": [
+            "server/src/engines"
+          ],
+          "dependencies": []
+        },
+        {
+          "id": "6b1b1a46d195c3bf55323cf6",
+          "name": "MongoDB models",
+          "category": "database",
+          "criticality": "medium",
+          "review": false,
+          "directories": [
+            "server/src/models.js"
+          ],
+          "dependencies": []
+        },
+        {
+          "id": "6b1b1a46d195c3bf55323cf7",
+          "name": "Express API",
+          "category": "api",
+          "criticality": "medium",
+          "review": false,
+          "directories": [
+            "server/src"
+          ],
+          "dependencies": [
+            "6b1b1a46d195c3bf55323cf5",
+            "6b1b1a46d195c3bf55323cf6"
+          ]
+        },
+        {
+          "id": "6b1b1a46d195c3bf55323cf8",
+          "name": "Verification and developer tools",
+          "category": "tests",
+          "criticality": "medium",
+          "review": false,
+          "directories": [
+            ".github",
+            "client/tests",
+            "docs",
+            "eslint.config.js",
+            "examples",
+            "package-lock.json",
+            "package.json",
+            "scripts",
+            "server/tests",
+            "vite.config.js",
+            "vitest.config.js"
+          ],
+          "dependencies": [
+            "6b1b1a46d195c3bf55323cf7"
+          ]
+        },
+        {
+          "id": "6b1b1a47d195c3bf55323cff",
+          "name": "React workspace",
+          "category": "frontend",
+          "criticality": "medium",
+          "review": false,
+          "directories": [
+            "client"
+          ],
+          "dependencies": [
+            "6b1b1a46d195c3bf55323cf7"
+          ]
+        }
+      ],
+      "files": [
+        {
+          "path": "client/index.html",
+          "status": "modified",
+          "componentId": "6b1b1a47d195c3bf55323cff",
+          "rule": "client",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "client/postcss.config.js",
+          "status": "modified",
+          "componentId": "6b1b1a47d195c3bf55323cff",
+          "rule": "client",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "client/src/Auth.jsx",
+          "status": "added",
+          "componentId": "6b1b1a47d195c3bf55323cff",
+          "rule": "client",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "client/src/Chart.jsx",
+          "status": "added",
+          "componentId": "6b1b1a47d195c3bf55323cff",
+          "rule": "client",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "client/src/Editors.jsx",
+          "status": "added",
+          "componentId": "6b1b1a47d195c3bf55323cff",
+          "rule": "client",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "client/src/Graph.jsx",
+          "status": "added",
+          "componentId": "6b1b1a47d195c3bf55323cff",
+          "rule": "client",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "client/src/Release.jsx",
+          "status": "added",
+          "componentId": "6b1b1a47d195c3bf55323cff",
+          "rule": "client",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "client/src/Workspace.jsx",
+          "status": "added",
+          "componentId": "6b1b1a47d195c3bf55323cff",
+          "rule": "client",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "client/src/api.js",
+          "status": "added",
+          "componentId": "6b1b1a47d195c3bf55323cff",
+          "rule": "client",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "client/src/main.jsx",
+          "status": "added",
+          "componentId": "6b1b1a47d195c3bf55323cff",
+          "rule": "client",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "client/src/style.css",
+          "status": "added",
+          "componentId": "6b1b1a47d195c3bf55323cff",
+          "rule": "client",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "client/src/ui.jsx",
+          "status": "added",
+          "componentId": "6b1b1a47d195c3bf55323cff",
+          "rule": "client",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "client/tailwind.config.js",
+          "status": "modified",
+          "componentId": "6b1b1a47d195c3bf55323cff",
+          "rule": "client",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "client/tests/workspace.test.jsx",
+          "status": "added",
+          "componentId": "6b1b1a46d195c3bf55323cf8",
+          "rule": "client/tests",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "docs/PROGRESS.md",
+          "status": "modified",
+          "componentId": "6b1b1a46d195c3bf55323cf8",
+          "rule": "docs",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "eslint.config.js",
+          "status": "modified",
+          "componentId": "6b1b1a46d195c3bf55323cf8",
+          "rule": "eslint.config.js",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "examples/git-changes/README.md",
+          "status": "added",
+          "componentId": "6b1b1a46d195c3bf55323cf8",
+          "rule": "examples",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "examples/test-reports/graph-vitest.json",
+          "status": "added",
+          "componentId": "6b1b1a46d195c3bf55323cf8",
+          "rule": "examples",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "package-lock.json",
+          "status": "modified",
+          "componentId": "6b1b1a46d195c3bf55323cf8",
+          "rule": "package-lock.json",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "package.json",
+          "status": "modified",
+          "componentId": "6b1b1a46d195c3bf55323cf8",
+          "rule": "package.json",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "scripts/browser-smoke.js",
+          "status": "added",
+          "componentId": "6b1b1a46d195c3bf55323cf8",
+          "rule": "scripts",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "scripts/dev.js",
+          "status": "added",
+          "componentId": "6b1b1a46d195c3bf55323cf8",
+          "rule": "scripts",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "scripts/local-mongo.js",
+          "status": "added",
+          "componentId": "6b1b1a46d195c3bf55323cf8",
+          "rule": "scripts",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "scripts/seed.js",
+          "status": "added",
+          "componentId": "6b1b1a46d195c3bf55323cf8",
+          "rule": "scripts",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "scripts/self-verify.js",
+          "status": "added",
+          "componentId": "6b1b1a46d195c3bf55323cf8",
+          "rule": "scripts",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "server/src/app.js",
+          "status": "added",
+          "componentId": "6b1b1a46d195c3bf55323cf7",
+          "rule": "server/src",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "server/src/auth.js",
+          "status": "added",
+          "componentId": "6b1b1a46d195c3bf55323cf7",
+          "rule": "server/src",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "server/src/engines/changes.js",
+          "status": "added",
+          "componentId": "6b1b1a46d195c3bf55323cf5",
+          "rule": "server/src/engines",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "server/src/engines/context.js",
+          "status": "added",
+          "componentId": "6b1b1a46d195c3bf55323cf5",
+          "rule": "server/src/engines",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "server/src/engines/evidence.js",
+          "status": "added",
+          "componentId": "6b1b1a46d195c3bf55323cf5",
+          "rule": "server/src/engines",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "server/src/engines/graph.js",
+          "status": "added",
+          "componentId": "6b1b1a46d195c3bf55323cf5",
+          "rule": "server/src/engines",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "server/src/engines/patch.js",
+          "status": "added",
+          "componentId": "6b1b1a46d195c3bf55323cf5",
+          "rule": "server/src/engines",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "server/src/engines/policy.js",
+          "status": "added",
+          "componentId": "6b1b1a46d195c3bf55323cf5",
+          "rule": "server/src/engines",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "server/src/errors.js",
+          "status": "added",
+          "componentId": "6b1b1a46d195c3bf55323cf7",
+          "rule": "server/src",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "server/src/models.js",
+          "status": "added",
+          "componentId": "6b1b1a46d195c3bf55323cf6",
+          "rule": "server/src/models.js",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "server/src/routes.js",
+          "status": "added",
+          "componentId": "6b1b1a46d195c3bf55323cf7",
+          "rule": "server/src",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "server/src/services/demo.js",
+          "status": "added",
+          "componentId": "6b1b1a46d195c3bf55323cf7",
+          "rule": "server/src",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "server/src/services/project.js",
+          "status": "added",
+          "componentId": "6b1b1a46d195c3bf55323cf7",
+          "rule": "server/src",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "server/src/services/release.js",
+          "status": "added",
+          "componentId": "6b1b1a46d195c3bf55323cf7",
+          "rule": "server/src",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "server/src/start.js",
+          "status": "added",
+          "componentId": "6b1b1a46d195c3bf55323cf7",
+          "rule": "server/src",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "server/src/validation.js",
+          "status": "added",
+          "componentId": "6b1b1a46d195c3bf55323cf7",
+          "rule": "server/src",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "server/tests/api.test.js",
+          "status": "added",
+          "componentId": "6b1b1a46d195c3bf55323cf8",
+          "rule": "server/tests",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "server/tests/engines.test.js",
+          "status": "added",
+          "componentId": "6b1b1a46d195c3bf55323cf8",
+          "rule": "server/tests",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "server/tests/graph.test.js",
+          "status": "added",
+          "componentId": "6b1b1a46d195c3bf55323cf8",
+          "rule": "server/tests",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "server/tests/patch.test.js",
+          "status": "added",
+          "componentId": "6b1b1a46d195c3bf55323cf8",
+          "rule": "server/tests",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "vite.config.js",
+          "status": "modified",
+          "componentId": "6b1b1a46d195c3bf55323cf8",
+          "rule": "vite.config.js",
+          "reason": "Most specific directory"
+        },
+        {
+          "path": "vitest.config.js",
+          "status": "modified",
+          "componentId": "6b1b1a46d195c3bf55323cf8",
+          "rule": "vitest.config.js",
+          "reason": "Most specific directory"
+        }
+      ],
+      "nodes": [
+        {
+          "id": "6b1b1a46d195c3bf55323cf5",
+          "name": "Analysis engines",
+          "distance": 0,
+          "path": [
+            "6b1b1a46d195c3bf55323cf5"
+          ],
+          "kind": "changed"
+        },
+        {
+          "id": "6b1b1a46d195c3bf55323cf6",
+          "name": "MongoDB models",
+          "distance": 0,
+          "path": [
+            "6b1b1a46d195c3bf55323cf6"
+          ],
+          "kind": "changed"
+        },
+        {
+          "id": "6b1b1a46d195c3bf55323cf7",
+          "name": "Express API",
+          "distance": 0,
+          "path": [
+            "6b1b1a46d195c3bf55323cf7"
+          ],
+          "kind": "changed"
+        },
+        {
+          "id": "6b1b1a46d195c3bf55323cf8",
+          "name": "Verification and developer tools",
+          "distance": 0,
+          "path": [
+            "6b1b1a46d195c3bf55323cf8"
+          ],
+          "kind": "changed"
+        },
+        {
+          "id": "6b1b1a47d195c3bf55323cff",
+          "name": "React workspace",
+          "distance": 0,
+          "path": [
+            "6b1b1a47d195c3bf55323cff"
+          ],
+          "kind": "changed"
+        }
+      ],
+      "requirements": [
+        {
+          "id": "tests:6b1b1a46d195c3bf55323cf5",
+          "title": "Passing tests · Analysis engines",
+          "type": "automated_test_report",
+          "reason": "Mapped source changed",
+          "componentId": "6b1b1a46d195c3bf55323cf5",
+          "mandatory": true
+        },
+        {
+          "id": "tests:6b1b1a46d195c3bf55323cf6",
+          "title": "Passing tests · MongoDB models",
+          "type": "automated_test_report",
+          "reason": "Mapped source changed",
+          "componentId": "6b1b1a46d195c3bf55323cf6",
+          "mandatory": true
+        },
+        {
+          "id": "tests:6b1b1a46d195c3bf55323cf7",
+          "title": "Passing tests · Express API",
+          "type": "automated_test_report",
+          "reason": "Mapped source changed",
+          "componentId": "6b1b1a46d195c3bf55323cf7",
+          "mandatory": true
+        },
+        {
+          "id": "tests:6b1b1a46d195c3bf55323cf8",
+          "title": "Passing tests · Verification and developer tools",
+          "type": "automated_test_report",
+          "reason": "Mapped source changed",
+          "componentId": "6b1b1a46d195c3bf55323cf8",
+          "mandatory": true
+        },
+        {
+          "id": "tests:6b1b1a47d195c3bf55323cff",
+          "title": "Passing tests · React workspace",
+          "type": "automated_test_report",
+          "reason": "Mapped source changed",
+          "componentId": "6b1b1a47d195c3bf55323cff",
+          "mandatory": true
+        },
+        {
+          "id": "review:6b1b1a47d195c3bf55323cff",
+          "title": "Review · React workspace",
+          "type": "manual_review",
+          "reason": "Check layout and accessibility",
+          "componentId": "6b1b1a47d195c3bf55323cff",
+          "mandatory": true
+        },
+        {
+          "id": "rollback",
+          "title": "Document rollback procedure",
+          "type": "rollback_documentation",
+          "reason": "Record recovery steps for this candidate",
+          "componentId": null,
+          "mandatory": true
+        }
+      ],
+      "configurationVersion": 6,
+      "policyVersion": 1,
+      "fingerprint": "83ebe31ffe451173407753b2a174c7378261b7f5ca8c434341479fa0f3099852"
+    }
+  },
+  "evidence": [
+    {
+      "_id": "6b1b1a46d195c3bf55323cfe",
+      "project": "6b1b1a46d195c3bf55323cf4",
+      "release": "6b1b1a46d195c3bf55323cf9",
+      "submittedBy": "6b1b1a46d195c3bf55323cf3",
+      "requirementId": "rollback",
+      "type": "rollback_documentation",
+      "revision": 1,
+      "serial": 6,
+      "fingerprint": "fe8ea7de0bf3b32bba41a2291adffd3c87abda96c8b9345ed145e3680a606dd2",
+      "commitSha": "c25fb60e7df0252321d4a3b8e0cab105c4f621ca",
+      "filename": "",
+      "summary": {
+        "passed": true,
+        "note": "Proposed local rollback: use a separate checkout of 96df73f7e06468d9a7e373aa3b25299983a88293 and its lockfile; retain the database and export the report before switching. This procedure has not been exercised.",
+        "selfReported": true
+      },
+      "contentHash": "e736a7abff6c05ba6cafe7010b1341137e2c24d5ae8f1c32b7f4867b7b8622a5",
+      "createdAt": "2026-12-10T21:31:50.974Z",
+      "updatedAt": "2026-12-10T21:31:50.974Z",
+      "__v": 0,
+      "stale": true
+    },
+    {
+      "_id": "6b1b1a46d195c3bf55323cfd",
+      "project": "6b1b1a46d195c3bf55323cf4",
+      "release": "6b1b1a46d195c3bf55323cf9",
+      "submittedBy": "6b1b1a46d195c3bf55323cf3",
+      "requirementId": "tests:6b1b1a46d195c3bf55323cf8",
+      "type": "automated_test_report",
+      "revision": 1,
+      "serial": 5,
+      "fingerprint": "fe8ea7de0bf3b32bba41a2291adffd3c87abda96c8b9345ed145e3680a606dd2",
+      "commitSha": "c25fb60e7df0252321d4a3b8e0cab105c4f621ca",
+      "filename": "first-vitest.json",
+      "summary": {
+        "passed": true,
+        "totalTests": 26,
+        "passedTests": 26,
+        "failedTests": 0,
+        "skippedTests": 0,
+        "totalSuites": 6,
+        "suiteNames": [
+          "api.test.js",
+          "engines.test.js",
+          "graph.test.js"
+        ],
+        "durationMs": 6434.257568359375
+      },
+      "contentHash": "77d0c76d1e9d9e76b556ade6a6fc05213d7c7f487937769d2f560a578e87fd2a",
+      "createdAt": "2026-12-10T21:31:50.951Z",
+      "updatedAt": "2026-12-10T21:31:50.951Z",
+      "__v": 0,
+      "stale": true
+    },
+    {
+      "_id": "6b1b1a46d195c3bf55323cfc",
+      "project": "6b1b1a46d195c3bf55323cf4",
+      "release": "6b1b1a46d195c3bf55323cf9",
+      "submittedBy": "6b1b1a46d195c3bf55323cf3",
+      "requirementId": "tests:6b1b1a46d195c3bf55323cf7",
+      "type": "automated_test_report",
+      "revision": 1,
+      "serial": 4,
+      "fingerprint": "fe8ea7de0bf3b32bba41a2291adffd3c87abda96c8b9345ed145e3680a606dd2",
+      "commitSha": "c25fb60e7df0252321d4a3b8e0cab105c4f621ca",
+      "filename": "first-vitest.json",
+      "summary": {
+        "passed": true,
+        "totalTests": 26,
+        "passedTests": 26,
+        "failedTests": 0,
+        "skippedTests": 0,
+        "totalSuites": 6,
+        "suiteNames": [
+          "api.test.js",
+          "engines.test.js",
+          "graph.test.js"
+        ],
+        "durationMs": 6434.257568359375
+      },
+      "contentHash": "77d0c76d1e9d9e76b556ade6a6fc05213d7c7f487937769d2f560a578e87fd2a",
+      "createdAt": "2026-12-10T21:31:50.929Z",
+      "updatedAt": "2026-12-10T21:31:50.929Z",
+      "__v": 0,
+      "stale": true
+    },
+    {
+      "_id": "6b1b1a46d195c3bf55323cfb",
+      "project": "6b1b1a46d195c3bf55323cf4",
+      "release": "6b1b1a46d195c3bf55323cf9",
+      "submittedBy": "6b1b1a46d195c3bf55323cf3",
+      "requirementId": "tests:6b1b1a46d195c3bf55323cf6",
+      "type": "automated_test_report",
+      "revision": 1,
+      "serial": 3,
+      "fingerprint": "fe8ea7de0bf3b32bba41a2291adffd3c87abda96c8b9345ed145e3680a606dd2",
+      "commitSha": "c25fb60e7df0252321d4a3b8e0cab105c4f621ca",
+      "filename": "first-vitest.json",
+      "summary": {
+        "passed": true,
+        "totalTests": 26,
+        "passedTests": 26,
+        "failedTests": 0,
+        "skippedTests": 0,
+        "totalSuites": 6,
+        "suiteNames": [
+          "api.test.js",
+          "engines.test.js",
+          "graph.test.js"
+        ],
+        "durationMs": 6434.257568359375
+      },
+      "contentHash": "77d0c76d1e9d9e76b556ade6a6fc05213d7c7f487937769d2f560a578e87fd2a",
+      "createdAt": "2026-12-10T21:31:50.904Z",
+      "updatedAt": "2026-12-10T21:31:50.904Z",
+      "__v": 0,
+      "stale": true
+    },
+    {
+      "_id": "6b1b1a46d195c3bf55323cfa",
+      "project": "6b1b1a46d195c3bf55323cf4",
+      "release": "6b1b1a46d195c3bf55323cf9",
+      "submittedBy": "6b1b1a46d195c3bf55323cf3",
+      "requirementId": "tests:6b1b1a46d195c3bf55323cf5",
+      "type": "automated_test_report",
+      "revision": 1,
+      "serial": 2,
+      "fingerprint": "fe8ea7de0bf3b32bba41a2291adffd3c87abda96c8b9345ed145e3680a606dd2",
+      "commitSha": "c25fb60e7df0252321d4a3b8e0cab105c4f621ca",
+      "filename": "first-vitest.json",
+      "summary": {
+        "passed": true,
+        "totalTests": 26,
+        "passedTests": 26,
+        "failedTests": 0,
+        "skippedTests": 0,
+        "totalSuites": 6,
+        "suiteNames": [
+          "api.test.js",
+          "engines.test.js",
+          "graph.test.js"
+        ],
+        "durationMs": 6434.257568359375
+      },
+      "contentHash": "77d0c76d1e9d9e76b556ade6a6fc05213d7c7f487937769d2f560a578e87fd2a",
+      "createdAt": "2026-12-10T21:31:50.881Z",
+      "updatedAt": "2026-12-10T21:31:50.881Z",
+      "__v": 0,
+      "stale": true
+    }
+  ],
+  "policy": {
+    "decision": "Blocked",
+    "rows": [
+      {
+        "id": "analysis",
+        "title": "Current analysis",
+        "status": "passed",
+        "blocking": false,
+        "reason": "Snapshot matches configuration",
+        "action": "",
+        "requirementId": null
+      },
+      {
+        "id": "mapping",
+        "title": "File ownership",
+        "status": "passed",
+        "blocking": false,
+        "reason": "All paths mapped",
+        "action": "",
+        "requirementId": null
+      },
+      {
+        "id": "tests:6b1b1a46d195c3bf55323cf5",
+        "title": "Passing tests · Analysis engines",
+        "status": "stale",
+        "blocking": true,
+        "reason": "Evidence belongs to an earlier context",
+        "action": "Submit current automated test report",
+        "requirementId": "tests:6b1b1a46d195c3bf55323cf5"
+      },
+      {
+        "id": "tests:6b1b1a46d195c3bf55323cf6",
+        "title": "Passing tests · MongoDB models",
+        "status": "stale",
+        "blocking": true,
+        "reason": "Evidence belongs to an earlier context",
+        "action": "Submit current automated test report",
+        "requirementId": "tests:6b1b1a46d195c3bf55323cf6"
+      },
+      {
+        "id": "tests:6b1b1a46d195c3bf55323cf7",
+        "title": "Passing tests · Express API",
+        "status": "stale",
+        "blocking": true,
+        "reason": "Evidence belongs to an earlier context",
+        "action": "Submit current automated test report",
+        "requirementId": "tests:6b1b1a46d195c3bf55323cf7"
+      },
+      {
+        "id": "tests:6b1b1a46d195c3bf55323cf8",
+        "title": "Passing tests · Verification and developer tools",
+        "status": "stale",
+        "blocking": true,
+        "reason": "Evidence belongs to an earlier context",
+        "action": "Submit current automated test report",
+        "requirementId": "tests:6b1b1a46d195c3bf55323cf8"
+      },
+      {
+        "id": "tests:6b1b1a47d195c3bf55323cff",
+        "title": "Passing tests · React workspace",
+        "status": "missing",
+        "blocking": true,
+        "reason": "Evidence required",
+        "action": "Submit current automated test report",
+        "requirementId": "tests:6b1b1a47d195c3bf55323cff"
+      },
+      {
+        "id": "review:6b1b1a47d195c3bf55323cff",
+        "title": "Review · React workspace",
+        "status": "missing",
+        "blocking": true,
+        "reason": "Evidence required",
+        "action": "Submit current manual review",
+        "requirementId": "review:6b1b1a47d195c3bf55323cff"
+      },
+      {
+        "id": "rollback",
+        "title": "Document rollback procedure",
+        "status": "stale",
+        "blocking": true,
+        "reason": "Evidence belongs to an earlier context",
+        "action": "Submit current rollback documentation",
+        "requirementId": "rollback"
+      }
+    ]
+  },
+  "rollbackPlan": null,
+  "trust": "Test results and commit associations are supplied by the submitter. ReleaseProof checks their structure and recorded context. Source provenance and execution are unverified.",
+  "generatedAt": "2026-12-10T21:31:51.082Z"
+}
