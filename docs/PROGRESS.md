@@ -11,3 +11,13 @@ Implemented models, validation, auth, project locks, component registry and revi
 Ran npm install --engine-strict, npm test with the JSON reporter for graph tests, and npm test. All 26 backend tests passed on MongoDB 8.0.11. The real reporter fixture retains results with its machine-specific suite path shortened. Suggested commit: feat: verify release candidates with project-scoped MongoDB transactions.
 
 Interview focus: a project document write inside a transaction serializes configuration and release mutations. A submitted serial protects against old browser state. The fingerprint and revision protect against reusing prior evidence, including after reverting to a previously seen context.
+
+## React workspace and product polish
+Implemented account forms, protected project routes, registry editors, a React Flow graph with a text alternative, project analytics, release analysis, evidence submission, policy gates, activity and report export under client/src. Added React Testing Library tests, a headless Chrome workflow in scripts/browser-smoke.js, a repeatable synthetic dataset, and actual screenshots in docs/screenshots.
+
+The first 30 Vitest tests passed. The browser workflow reached fresh evidence after a revision change before its report-button selector timed out. Corrected the selector to the displayed label. Chrome then finished the full workflow, including release recording and mobile navigation. Interview focus: frontend query invalidation refreshes decisions, and disabled controls mirror the server policy.
+
+## Quality and debugging
+Reproduced a semantic-order defect: editing directory mappings from [src, lib] to [lib, src] advanced configurationVersion from 3 to 4. Fixed comparison of set-valued fields in services/project.js and added an API regression. Added a bounded Git text-patch reader with hunk validation and digest binding. The 34-test suite passed on updated Vitest 4.1.12.
+
+The original production audit identified MongoDB driver advisories. Updated Mongoose and reran integration tests. Updated Vitest and the isolated MongoDB harness after a separate development audit. The subsequent full npm audit returned zero known advisories. Lint passed. The Vite production bundle built and was exercised in Chrome. Started the local persistent development replica set and verified the Vite-proxied readiness response. Suggested commit: feat: deliver the release review workspace and verification workflows.

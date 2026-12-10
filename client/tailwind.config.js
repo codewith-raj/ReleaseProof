@@ -1,1 +1,4 @@
-export default {content:['./client/index.html','./client/src/**/*.{js,jsx}'],corePlugins:{preflight:false}};
+export default {
+  content: ['./client/index.html', './client/src/**/*.{js,jsx}'],
+  corePlugins: { preflight: false },
+};

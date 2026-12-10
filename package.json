@@ -13,7 +13,8 @@
     "lint": "eslint .",
     "test": "vitest run",
     "seed": "node --env-file-if-exists=.env scripts/seed.js",
-    "test:browser": "node scripts/browser-smoke.js"
+    "test:browser": "node scripts/browser-smoke.js",
+    "self-verify": "node scripts/self-verify.js"
   },
   "dependencies": {
     "@tanstack/react-query": "^5.80.0",
@@ -25,7 +26,7 @@
     "helmet": "^8.1.0",
     "jsonwebtoken": "^9.0.2",
     "lucide-react": "^0.544.0",
-    "mongoose": "^8.19.0",
+    "mongoose": "^9.13.4",
     "motion": "^12.23.0",
     "pino": "^9.9.0",
     "react": "^19.1.0",
@@ -37,20 +38,20 @@
   },
   "devDependencies": {
     "@eslint/js": "^9.39.0",
+    "@playwright/test": "^1.56.0",
     "@testing-library/react": "^16.3.0",
     "@vitejs/plugin-react": "^5.1.0",
-    "@playwright/test": "^1.56.0",
+    "autoprefixer": "^10.4.21",
     "eslint": "^9.39.0",
     "eslint-plugin-react": "^7.37.5",
     "globals": "^16.4.0",
     "jsdom": "^26.1.0",
-    "mongodb-memory-server-core": "^10.2.0",
+    "mongodb-memory-server-core": "^12.0.0",
+    "postcss": "^8.5.6",
     "prettier": "^3.6.2",
     "supertest": "^7.1.4",
     "tailwindcss": "^3.4.17",
-    "autoprefixer": "^10.4.21",
-    "postcss": "^8.5.6",
     "vite": "^7.1.0",
-    "vitest": "^3.2.4"
+    "vitest": "^4.1.12"
   }
 }
