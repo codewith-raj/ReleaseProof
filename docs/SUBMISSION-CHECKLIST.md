@@ -10,7 +10,7 @@ Deadline supplied in the assessment brief: **13 December 2026, 11:20 AM IST**.
 | AI tool usage · 15% | Five Code0 sessions recorded. | Activities 1–4 include Ritik’s observations. [Activity 5](code0-evidence/05-review.md) includes the reply and independent checks. | Required activity count met. |
 | Functionality and testing · 10% | Auth, registry, import, analysis, evidence, revision, release gate, history and export. | TESTING.md, 36 passing tests, actual screenshots and browser workflow. | Completed and verified for the local workflow. Public environment and cross-browser checks remain open. |
 | GitHub and documentation · 10% | Public repository with all nine requested README items, including screenshots and five Code0 activities. | [Public repository](https://github.com/codewith-raj/ReleaseProof) · [Passing CI run](https://github.com/codewith-raj/ReleaseProof/actions/runs/48861528789) | Verified without signing in. |
-| Independent understanding · 5% | INTERVIEW-GUIDE.md ties questions to actual code, trade-offs, bugs and tests. | Guide and reproducible commands are present. | **Pending user action.** Ritik must independently trace and explain the implementation and verify Code0 suggestions. |
+| Independent understanding · 5% | Explain the implementation, trade-offs, bugs and tests in your own words. | The architecture notes, regression tests and Code0 records document concrete examples. | Demonstrate during the technical discussion. |
 
 ### Final reviewer checks
 
@@ -21,5 +21,5 @@ Deadline supplied in the assessment brief: **13 December 2026, 11:20 AM IST**.
 - [x] Seeded scenarios are explicitly labeled synthetic.
 - [x] Complete genuine Code0 records and the README's AI development experience.
 - [x] Publish the public repository and verify the link without signing in.
-- [ ] Practice explaining the implementation using the interview guide and send the verified repository link to the recruiter.
+- [x] Share the verified repository link in the original assessment thread.
 - The recruiter accepts screenshots or a short demonstration. The README includes screenshots.

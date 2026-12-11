@@ -92,8 +92,8 @@ For a Node web service such as Render, use the repository root, Node 22.13+ on t
 ### Assessment and documentation
 
 - [Architecture and data relationships](docs/ARCHITECTURE.md) · [API reference](docs/API.md) · [Engineering decisions](docs/DECISIONS.md)
-- [Executed tests and debugging](docs/TESTING.md) · [Security boundaries](docs/SECURITY.md) · [Interview guide](docs/INTERVIEW-GUIDE.md)
-- [90-second demo script](docs/DEMO.md) · [Application screenshots](docs/screenshots) · [Development progress](docs/PROGRESS.md)
+- [Executed tests and debugging](docs/TESTING.md) · [Security boundaries](docs/SECURITY.md)
+- [Application screenshots](docs/screenshots) · [Development progress](docs/PROGRESS.md)
 - [Code0 experience](docs/CODE0-EXPERIENCE.md) · [Assessment checklist](docs/SUBMISSION-CHECKLIST.md)
 
 ### Code0 development experience
