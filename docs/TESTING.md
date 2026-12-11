@@ -37,4 +37,6 @@ A separate local production-mode startup probe verified process health, database
 
 ### Remaining verification boundaries
 
-Live Atlas networking, a public HTTPS deployment, hosted GitHub Actions, independent Code0 sessions, penetration testing, screen-reader testing and production load limits require additional evidence. The current automated workflow covers Chromium. Real-device, Firefox and Safari checks have not been performed.
+Hosted GitHub Actions passed installation, lint, all 36 tests, the build and the Chromium workflow. [Passing run](https://github.com/codewith-raj/ReleaseProof/actions/runs/48861528789)
+
+The deployed Atlas connection, public HTTPS operation, screen-reader behavior and production load limits remain unverified. The current automated workflow covers Chromium. Real-device, Firefox and Safari checks have not been performed.

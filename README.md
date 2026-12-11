@@ -96,6 +96,18 @@ For a Node web service such as Render, use the repository root, Node 22.13+ on t
 - [90-second demo script](docs/DEMO.md) · [Application screenshots](docs/screenshots) · [Development progress](docs/PROGRESS.md)
 - [Code0 experience](docs/CODE0-EXPERIENCE.md) · [Assessment checklist](docs/SUBMISSION-CHECKLIST.md)
 
-**AI development experience.** Codex implemented and tested the application. In Activity 1, CodeZero traced a Git change import and Ritik explained how serial, revision and evidence staleness behave. In Activity 2, CodeZero traced candidate creation. Codex corrected the order of body validation and verified that a rejected create rolls back the project lock increment. The assessment calls for three to five activities. [Activity 1 evidence](docs/code0-evidence/01-architecture.md) · [Activity 2 evidence](docs/code0-evidence/02-api-mongodb.md) In Activity 3, the graph engine showed that both consumers of A are reachable when D changes, correcting CodeZero’s proposed assertion. [Activity 3 evidence](docs/code0-evidence/03-graph.md) Activity 4 reviewed the directory-reordering regression and verified its fix against the API suite. [Activity 4 evidence](docs/code0-evidence/04-debugging.md) Activity 5 reviewed stale evidence and concurrent approvals. [Final verification](docs/code0-evidence/05-review.md)
+### Code0 development experience
 
-**Current limitations.** Verification is single-owner. Project-level configuration changes invalidate all active analyses conservatively. Imports support a bounded Git subset and Vitest JSON. The dashboard shows recent recorded decisions and activity. Full historical analytics, signed CI provenance, team roles and more report formats are potential extensions. No public deployment or hosted CI run has been verified.
+Codex implemented and tested ReleaseProof. Ritik directed five read-only reviews using the Frigga Cloud Code0 VS Code extension and supplied his own explanations for Activities 1–4. The records include the actual prompts and replies, source checks, corrections, and outcomes.
+
+| Activity | Outcome |
+| --- | --- |
+| [1. Architecture](docs/code0-evidence/01-architecture.md) | Traced a Git change import and verified when serial, revision and evidence freshness change. |
+| [2. API and MongoDB](docs/code0-evidence/02-api-mongodb.md) | Corrected the validation order and verified that an invalid candidate rolls back the project lock increment. |
+| [3. Dependency graph](docs/code0-evidence/03-graph.md) | Verified breadth-first traversal and corrected a proposed assertion for a cyclic graph. |
+| [4. Debugging](docs/code0-evidence/04-debugging.md) | Compared the old directory-order bug with the fix and verified the regression test. |
+| [5. Testing and release review](docs/code0-evidence/05-review.md) | Verified stale-evidence rejection and checked the serial and commit guards independently. |
+
+GitHub Actions passed installation, lint, 36 tests, the production build and the Chromium workflow. [Passing run](https://github.com/codewith-raj/ReleaseProof/actions/runs/48861528789)
+
+**Current limitations.** Verification is single-owner. Project-level configuration changes invalidate all active analyses conservatively. Imports support a bounded Git subset and Vitest JSON. The dashboard shows recent recorded decisions and activity. Full historical analytics, signed CI provenance, team roles and more report formats are potential extensions. The application currently runs locally.

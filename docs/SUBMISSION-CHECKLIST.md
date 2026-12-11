@@ -9,7 +9,7 @@ Deadline supplied in the assessment brief: **13 December 2026, 11:20 AM IST**.
 | Problem solving · 15% | Old evidence becomes ineligible when release context changes. A transaction prevents concurrent stale decisions. | docs/self-verification/stale-readiness.json, final report and concurrent API mutation tests. | Completed and verified. The service evaluates declared associations. |
 | AI tool usage · 15% | Five Code0 sessions recorded. | Activities 1–4 include Ritik’s observations. [Activity 5](code0-evidence/05-review.md) includes the reply and independent checks. | Required activity count met. |
 | Functionality and testing · 10% | Auth, registry, import, analysis, evidence, revision, release gate, history and export. | TESTING.md, 36 passing tests, actual screenshots and browser workflow. | Completed and verified for the local workflow. Public environment and cross-browser checks remain open. |
-| GitHub and documentation · 10% | Local Git history, README, screenshots, API/architecture docs, CI workflow and demonstration. | Local files and verification logs. No public repository URL or hosted CI run. | **Pending user action.** Publish when authorized and add the real repository, CI and demonstration links as applicable. |
+| GitHub and documentation · 10% | Public repository with all nine requested README items, including screenshots and five Code0 activities. | [Public repository](https://github.com/codewith-raj/ReleaseProof) · [Passing CI run](https://github.com/codewith-raj/ReleaseProof/actions/runs/48861528789) | Verified without signing in. |
 | Independent understanding · 5% | INTERVIEW-GUIDE.md ties questions to actual code, trade-offs, bugs and tests. | Guide and reproducible commands are present. | **Pending user action.** Ritik must independently trace and explain the implementation and verify Code0 suggestions. |
 
 ### Final reviewer checks
@@ -20,5 +20,6 @@ Deadline supplied in the assessment brief: **13 December 2026, 11:20 AM IST**.
 - [x] Screenshot and demo materials describe actual application behavior.
 - [x] Seeded scenarios are explicitly labeled synthetic.
 - [x] Complete genuine Code0 records and the README's AI development experience.
-- [ ] Perform the developer's independent walkthrough, publish the authorized public repository and confirm the submission link.
-- [ ] Verify hosted deployment only if including a live URL in the submission.
+- [x] Publish the public repository and verify the link without signing in.
+- [ ] Practice explaining the implementation using the interview guide and send the verified repository link to the recruiter.
+- The recruiter accepts screenshots or a short demonstration. The README includes screenshots.
