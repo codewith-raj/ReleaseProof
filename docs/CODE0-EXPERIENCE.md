@@ -1,14 +1,16 @@
 # Code0 development evidence
 
-**Status: Pending user action. Recorded Code0 activities: 0.** Codex implemented and tested this repository. Each entry below is a proposed activity for Ritik to run inside the frigga.code0 VS Code extension. Complete three to five with the actual interaction, an independent check and an outcome before submission. An installed extension alone provides no activity evidence.
+**Five Code0 sessions recorded.** Activities 1–4 include Ritik’s observations. Activity 5 includes the pre-submission verification.
 
 | When to run | Suggested Code0 interaction | Independent check |
 | --- | --- | --- |
-| After scaffolding, available now | Trace the client, API, services, engines and MongoDB models. Identify a coupling worth reviewing. | Follow the imports in client/src/main.jsx and server/src/app.js. Compare the result with ARCHITECTURE.md. |
-| After project and release APIs, available now | Trace candidate creation and explain precisely where ownership and the database session are enforced. | Inspect scope(), projectWork() and createRelease(). Run npm test -- server/tests/api.test.js. |
-| After the graph engine, available now | Trace multi-source BFS for a diamond with a cycle. Explain distance and predecessor selection. | Draw A → B → C and its reverse, then run npm test -- server/tests/graph.test.js. |
-| During debugging, available now | Compare the directory-rule comparison in c25fb60 with the regression in server/tests/api.test.js. Explain why reordering equivalent paths invalidated evidence and review the fix. | Inspect git show c25fb60:server/src/services/project.js. The actual failing assertion expected configuration version 3 and received 4. Check the current regression. Record your own observation. |
-| Before submission | Review whether an outdated evidence item or a concurrent approval can satisfy the current policy. Identify a gap in coverage. | Run npm test, npm run lint and npm run build. Check each recommendation against the code and the policy tests. |
+| Activity 1 · complete | Traced “Analyze changes” from the React form to the stored snapshot and revision history. | 29 tests passed. Ritik supplied his observation. [Record](code0-evidence/01-architecture.md) |
+| Activity 2 · complete | Traced candidate creation through authentication, validation and the MongoDB transaction. | 7 API tests passed. An isolated check confirmed that a rejected create rolls back the lock increment. [Record](code0-evidence/02-api-mongodb.md) |
+| Activity 3 · complete | Traced reverse-edge breadth-first search on a diamond with a cycle. | Both graph tests passed. Direct calls verified the tie-break and corrected CodeZero’s D-only prediction. [Record](code0-evidence/03-graph.md) |
+| Activity 4 · complete | Reviewed false invalidation from reordered directory mappings. | Compared historical and current code, corrected the example, and ran all 7 API tests. [Record](code0-evidence/04-debugging.md) |
+| Activity 5 · recorded | Reviewed stale evidence and concurrent status changes. | 36 tests, lint and build passed. [Record](code0-evidence/05-review.md) |
+
+The [Activity 1 walkthrough and session record](code0-evidence/01-architecture.md) includes the exact CodeZero prompt, the Git import trace, focused tests and evidence filenames.
 
 ### Record each completed activity
 

@@ -4,7 +4,7 @@
 
 ReleaseProof helps a developer answer a concrete release question: *do the available test results and reviews apply to this candidate?* It maps real Git changes to components, follows dependencies to potential consumers, and uses MongoDB-backed policies to block approval when verification is missing, failed or stale.
 
-Built by **Ritik Raj** for the Frigga Cloud Labs Software Developer Intern assessment. Code0 activity evidence is pending the developer's own sessions in VS Code.
+Built by **Ritik Raj** for the Frigga Cloud Labs Software Developer Intern assessment.
 
 ![ReleaseProof showing five clearly labeled synthetic release candidates, their target commits and their policy decisions](docs/screenshots/overview.png)
 
@@ -96,6 +96,6 @@ For a Node web service such as Render, use the repository root, Node 22.13+ on t
 - [90-second demo script](docs/DEMO.md) · [Application screenshots](docs/screenshots) · [Development progress](docs/PROGRESS.md)
 - [Code0 experience](docs/CODE0-EXPERIENCE.md) · [Assessment checklist](docs/SUBMISSION-CHECKLIST.md)
 
-**AI development experience.** Codex implemented the application, ran tests, reviewed observed failures and produced the evidence above. The required three to five genuine Code0 activities remain pending. The Code0 worksheet contains prompts, independent verification steps and an empty record template. Add only sessions actually performed and independently checked.
+**AI development experience.** Codex implemented and tested the application. In Activity 1, CodeZero traced a Git change import and Ritik explained how serial, revision and evidence staleness behave. In Activity 2, CodeZero traced candidate creation. Codex corrected the order of body validation and verified that a rejected create rolls back the project lock increment. The assessment calls for three to five activities. [Activity 1 evidence](docs/code0-evidence/01-architecture.md) · [Activity 2 evidence](docs/code0-evidence/02-api-mongodb.md) In Activity 3, the graph engine showed that both consumers of A are reachable when D changes, correcting CodeZero’s proposed assertion. [Activity 3 evidence](docs/code0-evidence/03-graph.md) Activity 4 reviewed the directory-reordering regression and verified its fix against the API suite. [Activity 4 evidence](docs/code0-evidence/04-debugging.md) Activity 5 reviewed stale evidence and concurrent approvals. [Final verification](docs/code0-evidence/05-review.md)
 
 **Current limitations.** Verification is single-owner. Project-level configuration changes invalidate all active analyses conservatively. Imports support a bounded Git subset and Vitest JSON. The dashboard shows recent recorded decisions and activity. Full historical analytics, signed CI provenance, team roles and more report formats are potential extensions. No public deployment or hosted CI run has been verified.
