@@ -7,7 +7,8 @@ import {
   cleanup,
   waitFor,
 } from '@testing-library/react';
-import { ImportForm, EvidenceForm, PolicyRows } from '../src/Release.jsx';
+import { ImportForm, EvidenceForm } from '../src/ReleaseForms.jsx';
+import { PolicyRows } from '../src/ReleaseReport.jsx';
 import Auth from '../src/Auth.jsx';
 beforeAll(() => {
   HTMLDialogElement.prototype.showModal = function () {

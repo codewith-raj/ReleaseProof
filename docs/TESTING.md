@@ -20,7 +20,7 @@ Registered an isolated account, created a project, registered a provider and con
 
 ### Actual debugging
 
-- An integration regression showed that reordering an unchanged set of directory mappings advanced the project configuration from 3 to 4. A normalized set comparison in services/project.js fixed false invalidation. The API regression now passes.
+- An integration regression showed that reordering an unchanged set of directory mappings advanced the project configuration from 3 to 4. A normalized comparison in services/project.js fixed false invalidation. The API regression creates its own ready candidate, then checks that reordered mappings preserve the configuration version, fingerprint, policy decision and current evidence.
 - The first Chrome test used “report” instead of the accessible button label “Readiness report.” The workflow reached the second evidence submission before the selector timed out. Correcting the selector let the complete workflow pass.
 - The initial dependency audit flagged the transitive MongoDB driver. Mongoose 9.13.4 resolved the production finding. Upgrading Vitest and the local MongoDB harness cleared the remaining development findings. Engine and integration tests were rerun.
 - The first host restart of the development service failed to select a MongoDB server within eight seconds. The launcher was retried with a 30-second selection window. The host readiness probe succeeded. Startup logs include the error class/code and omit credentials.

@@ -11,22 +11,3 @@
 | Activity 5 · recorded | Reviewed stale evidence and concurrent status changes. | 36 tests, lint and build passed. [Record](code0-evidence/05-review.md) |
 
 The [Activity 1 walkthrough and session record](code0-evidence/01-architecture.md) includes the exact CodeZero prompt, the Git import trace, focused tests and evidence filenames.
-
-### Record each completed activity
-
-Copy this table once per actual activity, replace the pending fields, and link any sanitized screenshot under docs/code0-evidence/ or relevant commit. Record the exact feature you used even if it differs from the suggestion.
-
-| Field | Actual observation |
-| --- | --- |
-| Activity and date | Pending |
-| Objective | Pending |
-| Code0 feature and exact prompt or interaction | Pending |
-| Relevant files | Pending |
-| Code0 contribution | Pending |
-| Independent inspection and verification commands | Pending |
-| Suggestions accepted or rejected and why | Pending |
-| Actual result | Pending |
-| Screenshot or commit evidence | Pending |
-| What I learned | Pending |
-
-If account setup, organization access or indexing prevents a session, record the specific screen or error and date. Keep credentials and private repository names out of screenshots. [Official extension listing and setup](https://marketplace.visualstudio.com/items?itemName=frigga.code0)

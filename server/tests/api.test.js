@@ -17,6 +17,28 @@ const call = (agent, method, path, body = {}) =>
     .set('X-ReleaseProof', 'workspace')
     .set('Content-Type', 'application/json')
     .send(method === 'get' ? undefined : body);
+const passingReport = readFileSync(
+  new URL('../../examples/test-reports/graph-vitest.json', import.meta.url),
+  'utf8',
+);
+async function supplyEvidence(get, send) {
+  const d = await get();
+  for (const q of d.release.snapshot.requirements) {
+    const auto = q.type === 'automated_test_report';
+    const res = await send(
+      'post',
+      '/evidence/' + (auto ? 'test-report' : 'manual'),
+      {
+        requirementId: q.id,
+        commitSha: d.release.targetCommit,
+        raw: auto
+          ? passingReport
+          : 'Restore the previous immutable version and verify startup.',
+      },
+    );
+    expect(res.status, res.body.error?.message).toBe(200);
+  }
+}
 let mongo, project, path, component, rid;
 const login = {
   email: 'tester@example.test',
@@ -122,32 +144,10 @@ it('enforces evidence and revision gates through release including concurrent mu
       serial: (await get()).release.serial,
       ...data,
     });
-  const raw = readFileSync(
-    new URL('../../examples/test-reports/graph-vitest.json', import.meta.url),
-    'utf8',
-  );
-  const supply = async () => {
-    const d = await get();
-    for (const q of d.release.snapshot.requirements) {
-      const auto = q.type === 'automated_test_report';
-      const res = await send(
-        'post',
-        '/evidence/' + (auto ? 'test-report' : 'manual'),
-        {
-          requirementId: q.id,
-          commitSha: d.release.targetCommit,
-          raw: auto
-            ? raw
-            : 'Restore the previous immutable version and verify startup.',
-        },
-      );
-      expect(res.status, res.body.error?.message).toBe(200);
-    }
-  };
   expect((await send('patch', '/status', { status: 'ready' })).status).toBe(
     409,
   );
-  await supply();
+  await supplyEvidence(get, send);
   expect((await send('patch', '/status', { status: 'released' })).status).toBe(
     409,
   );
@@ -168,7 +168,7 @@ it('enforces evidence and revision gates through release including concurrent mu
   ).toBe(200);
   expect((await get()).evidence.every((e) => e.stale)).toBe(true);
   expect(await History.countDocuments()).toBe(1);
-  await supply();
+  await supplyEvidence(get, send);
   await call(alice, 'patch', path + '/components/' + component._id, {
     name: 'Core',
     directories: ['src', 'lib'],
@@ -178,7 +178,7 @@ it('enforces evidence and revision gates through release including concurrent mu
     409,
   );
   await send('post', '/reanalyze', {});
-  await supply();
+  await supplyEvidence(get, send);
   const serial = (await get()).release.serial;
   const outcomes = await Promise.all(
     [1, 2].map(() =>
@@ -194,17 +194,79 @@ it('enforces evidence and revision gates through release including concurrent mu
   expect(await Evidence.countDocuments()).toBe(6);
 });
 it('preserves evidence context when equivalent directory mappings are reordered', async () => {
-  const res = await call(alice, 'get', path);
-  const before = res.body.data.configurationVersion;
+  const agent = request.agent(app);
+  const register = await call(agent, 'post', '/auth/register', {
+    name: 'Reorder reviewer',
+    email: 'reorder@example.test',
+    password: login.password,
+  });
+  expect(register.status).toBe(201);
+  const createdProject = await call(agent, 'post', '/projects', {
+    name: 'Directory order regression',
+  });
+  expect(createdProject.status).toBe(201);
+  const projectPath = '/projects/' + createdProject.body.data._id;
+  const createdComponent = await call(
+    agent,
+    'post',
+    projectPath + '/components',
+    {
+      name: 'Core',
+      directories: ['src', 'lib'],
+    },
+  );
+  expect(createdComponent.status).toBe(201);
+  const release = await call(agent, 'post', projectPath + '/releases', {
+    title: 'Candidate',
+    version: '1.0',
+    baseCommit: 'aaaaaaa',
+    targetCommit: 'bbbbbbb',
+  });
+  expect(release.status).toBe(201);
+  const releasePath = projectPath + '/releases/' + release.body.data._id;
+  const get = async () => {
+    const response = await call(agent, 'get', releasePath);
+    expect(response.status).toBe(200);
+    return response.body.data;
+  };
+  const send = async (method, sub, input) =>
+    call(agent, method, releasePath + sub, {
+      serial: (await get()).release.serial,
+      ...input,
+    });
+  expect(
+    (await send('post', '/import', { raw: 'M src/index.js' })).status,
+  ).toBe(200);
+  await supplyEvidence(get, send);
+  expect((await send('patch', '/status', { status: 'ready' })).status).toBe(
+    200,
+  );
+  const before = await get();
+  const beforeProject = (await call(agent, 'get', projectPath)).body.data;
+  expect(before.evidence.length).toBeGreaterThan(0);
+  expect(before.evidence.every((item) => !item.stale)).toBe(true);
+  expect(before.policy.decision).toBe('Ready for review');
+
   const edited = await call(
-    alice,
+    agent,
     'patch',
-    path + '/components/' + component._id,
+    projectPath + '/components/' + createdComponent.body.data._id,
     { name: 'Core', directories: ['lib', 'src'] },
   );
   expect(edited.status).toBe(200);
-  expect((await call(alice, 'get', path)).body.data.configurationVersion).toBe(
-    before,
+  expect(edited.body.data.directories).toEqual(['lib', 'src']);
+  const after = await get();
+  const afterProject = (await call(agent, 'get', projectPath)).body.data;
+  expect(afterProject.configurationVersion).toBe(
+    beforeProject.configurationVersion,
+  );
+  expect(after.release.status).toBe('ready');
+  expect(after.release.snapshot.fingerprint).toBe(
+    before.release.snapshot.fingerprint,
+  );
+  expect(after.policy).toEqual(before.policy);
+  expect(after.evidence.map(({ _id, stale }) => ({ _id, stale }))).toEqual(
+    before.evidence.map(({ _id }) => ({ _id, stale: false })),
   );
 });
 it('creates labeled examples with passing, stale, failed and unmapped releases', async () => {
